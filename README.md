@@ -1,4 +1,17 @@
-# C Programming Setup on Windows
+<h1 align="center">⚙️ C Programming Setup on Windows</h1>
+
+<p align="center">
+  <strong>Clean Windows C development workspace with Makefile build automation</strong><br />
+  Ready-to-compile starter setup for GCC / MinGW and VS Code on Windows
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Build-Makefile-0ea5e9?style=for-the-badge" alt="Makefile" />
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Windows" />
+</p>
+
+---
 
 This guide will help you set up a C programming environment on Windows, including installing Chocolatey, GCC (MinGW), and compiling your first C program.
 
